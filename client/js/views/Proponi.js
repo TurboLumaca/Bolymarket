@@ -78,7 +78,9 @@ export const Proponi = {
                             required aria-describedby="aiutoRegola"></textarea>
                         <p id="aiutoRegola" class="testo-piccolo attenuato">Indica quando vince il Sì e la fonte verificabile.</p>
                         <div class="info-regole">
-                            <button type="button" @mouseenter="mostraRegole = 'regola'" @mouseleave="mostraRegole = null">info</button>
+                            <button type="button" class="pulsante pulsante-contorno" aria-controls="infoRegole"
+                                :aria-expanded="mostraRegole === 'regola' ? 'true' : 'false'"
+                                @click="mostraRegole = mostraRegole === 'regola' ? null : 'regola'">Requisiti per l'approvazione</button>
                             <div id="infoRegole" v-show="mostraRegole === 'regola'">
                                 <p id="regoleFantasma">Per approvare la proposta</p>
                                 <ul>
