@@ -6,7 +6,7 @@ import { TestoErrore } from "./TestoErrore.js";
 
 export const PannelloOperazioni = {
     components: { IconaLato, TestoErrore },
-    props: { mercato: Object },
+    props: { mercato: Object, latoIniziale: String },
     emits: ["operato"],
     data() {
         return {
@@ -33,6 +33,11 @@ export const PannelloOperazioni = {
         }
     },
     watch: {
+        latoIniziale(valore) {
+            if (valore === "yes" || valore === "no") {
+                this.lato = valore;
+            }
+        },
         lato: "pianificaAnteprima",
         azione: "pianificaAnteprima",
         quote: "pianificaAnteprima"

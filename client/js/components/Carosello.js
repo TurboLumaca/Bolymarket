@@ -65,7 +65,7 @@ export const Carosello = {
             </article>
 
             <div class="comandi-carosello">
-                <a href="#/" class="grassetto" @click.prevent="vaiAllaLista">Vedi tutti i mercati</a>
+                <a href="#/" class="grassetto link-esteso" @click.prevent="vaiAllaLista">Vedi tutti i mercati</a>
                 <div v-if="mercati.length > 1" class="punti">
                     <button v-for="(m, i) in mercati" :key="m.id" type="button" class="tab-punto"
                         :aria-current="i === indice" :aria-label="'Mostra mercato ' + (i + 1) + ' di ' + mercati.length"

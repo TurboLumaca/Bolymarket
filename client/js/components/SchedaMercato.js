@@ -12,7 +12,6 @@ export const SchedaMercato = {
     methods: { giorno },
     template: `
         <article class="scheda scheda-mercato">
-            <p class="testo-piccolo attenuato">{{ mercato.category }} · {{ etichetteStato[mercato.status] }}</p>
             <h2 class="titolo-mercato">
                 <router-link :to="'/mercati/' + mercato.id" class="link-titolo">{{ mercato.question }}</router-link>
             </h2>
@@ -23,11 +22,12 @@ export const SchedaMercato = {
             <p v-if="mercato.status === 'resolved'" class="grassetto">
                 Risolto: {{ mercato.outcome === 'yes' ? 'Sì' : 'No' }}
             </p>
-            <p class="testo-piccolo attenuato">
-                {{ mercato.status === 'open' ? 'Chiude il' : 'Chiuso il' }} {{ giorno(mercato.closesAt) }} · {{ mercato.tradeCount }} operazioni
-            </p>
             <pulsanti-si-no v-if="mercato.status === 'open'" :id-mercato="mercato.id"
                 :prezzo-si="mercato.priceYes" :prezzo-no="mercato.priceNo"></pulsanti-si-no>
+            <p class="testo-piccolo attenuato piede-scheda">
+                {{ mercato.category }} · {{ etichetteStato[mercato.status] }} ·
+                {{ mercato.status === 'open' ? 'chiude il' : 'chiuso il' }} {{ giorno(mercato.closesAt) }} · {{ mercato.tradeCount }} op.
+            </p>
         </article>
     `
 };
