@@ -10,6 +10,7 @@ Questo documento descrive il codice attuale: client in `client/` con **Vue 3 e V
 - Sì e No non si distinguono solo per colore: testo, icona, bordo pieno o tratteggiato.
 - Grafici SVG con titolo e descrizione e alternativa in tabella.
 - Pannello di operazione: campi con `label`, errori collegati con `aria-describedby` e `role="alert"`, anteprima del costo annunciata con `aria-live`.
+- Mobile first: il CSS parte dal layout a 320-400 px (barra in alto, schede scorrevoli, ricerca, barra di navigazione fissa in basso, barra Sì/No fissa nella pagina del mercato) e aggiunge le media query `min-width` a 640, 768, 1024 e 1280 px. Su telefono la navigazione principale è in basso; da 768 px torna nell'intestazione.
 - Bersagli di tocco di almeno 44x44 px, focus visibile, tema scuro/chiaro/automatico (`client/js/tema.js`), `prefers-reduced-motion` rispettato.
 
 ## Verifica automatica con axe-core

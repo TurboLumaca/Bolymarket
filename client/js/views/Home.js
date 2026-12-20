@@ -95,7 +95,7 @@ export const Home = {
                         <h2 id="titoloLista" class="titolo-lista">
                             {{ categoria || 'Tutti i mercati' }}<span v-if="ricerca" class="attenuato normale"> · «{{ ricerca }}»</span>
                         </h2>
-                        <div role="group" aria-label="Stato del mercato" class="gruppo-chip">
+                        <div role="group" aria-label="Stato del mercato" class="gruppo-chip chip-scorrevoli">
                             <button v-for="[valore, etichetta] in stati" :key="valore" type="button" class="chip"
                                 :aria-pressed="stato === valore" @click="impostaStato(valore)">
                                 {{ etichetta }}
