@@ -1225,14 +1225,15 @@ legend.etichetta {
     }
 
     .griglia-intestazione {
-        grid-template-columns: auto minmax(8rem, 22rem) 1fr auto;
+        grid-template-columns: auto 1fr auto;
         grid-template-areas:
-            "marchio ricerca navigazione account"
-            "schede schede schede schede";
+            "marchio navigazione account"
+            "schede schede ricerca";
         column-gap: 16px;
     }
 
     .ricerca {
+        width: 18rem;
         padding-top: 0;
     }
 
