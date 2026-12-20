@@ -1,0 +1,198 @@
+[
+ {
+  "id": "home",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "home",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-1",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-1",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-3",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-3",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-4",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-4",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-1-anonimo",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "mercati-1-anonimo",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "proponi",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "proponi",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "gestore",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "gestore",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "gestore-dashboard",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "gestore-dashboard",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "portafoglio",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "portafoglio",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "classifica",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "classifica",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "accedi",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "accedi",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "registrati",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "registrati",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "privacy",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "privacy",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "pagina-che-non-esiste",
+  "tema": "dark",
+  "vw": 1200,
+  "errs": [],
+  "violazioni": []
+ },
+ {
+  "id": "pagina-che-non-esiste",
+  "tema": "light",
+  "vw": 320,
+  "errs": [],
+  "violazioni": []
+ }
+]
