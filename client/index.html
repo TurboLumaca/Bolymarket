@@ -23,6 +23,7 @@
         <cambio-tema></cambio-tema>
         <p><router-link to="/privacy">Informativa sulla privacy</router-link></p>
     </footer>
+    <navigazione-principale v-if="!schermo.grande"></navigazione-principale>
     <div class="solo-lettori" role="status" aria-live="polite">{{ annuncio.messaggio }}</div>
 </div>
 </body>
